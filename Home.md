@@ -1,3 +1,5 @@
+![Logo](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/icons/logo.png)
+
 JoyConverterはJoyConを片手デバイスとして使えるようにする、作業効率化ツールです。
 WindowsとMacに対応しています。
 
