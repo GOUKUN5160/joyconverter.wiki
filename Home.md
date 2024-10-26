@@ -17,9 +17,6 @@ WindowsとMacに対応しています。
 
 ## Windows
 
-### タスクトレイ
-![windows tasktray](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/windows-tasktray.png)
-
 ### 設定画面
 ![windows setting app tab](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/windows-app-tab.png)
 
@@ -28,9 +25,6 @@ WindowsとMacに対応しています。
 ![windows setting joycon tab](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/windows-joycon-tab.png)
 
 ## Mac
-
-### メニューバー
-![mac menubar]()
 
 ### 設定画面
 ![mac setting app tab]()
