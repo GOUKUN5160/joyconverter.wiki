@@ -27,8 +27,8 @@ WindowsとMacに対応しています。
 ## Mac
 
 ### 設定画面
-![mac setting app tab]()
+![mac setting add app](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/mac-app-tab.png)
 
-![mac action setting]()
+![mac add action](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/mac-add-action.png)
 
-![mac setting joycon tab]()
+![mac action setting](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/mac-action-setting.png)
