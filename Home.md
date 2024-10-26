@@ -18,14 +18,14 @@ WindowsとMacに対応しています。
 ## Windows
 
 ### タスクトレイ
-![windows tasktray]()
+![windows tasktray](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/windows-tasktray.png)
 
 ### 設定画面
-![windows setting app tab]()
+![windows setting app tab](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/windows-app-tab.png)
 
-![windows action setting]()
+![windows action setting](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/windows-action-setting.png)
 
-![windows setting joycon tab]()
+![windows setting joycon tab](https://raw.githubusercontent.com/GOUKUN5160/joyconverter/refs/heads/main/screenshots/windows-joycon-tab.png)
 
 ## Mac
 
