@@ -17,5 +17,24 @@ WindowsとMacに対応しています。
 
 ## Windows
 
+### タスクトレイ
+![windows tasktray]()
+
+### 設定画面
+![windows setting app tab]()
+
+![windows action setting]()
+
+![windows setting joycon tab]()
 
 ## Mac
+
+### メニューバー
+![mac menubar]()
+
+### 設定画面
+![mac setting app tab]()
+
+![mac action setting]()
+
+![mac setting joycon tab]()
